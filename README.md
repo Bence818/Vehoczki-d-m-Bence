@@ -19,3 +19,12 @@ A **Markdown** (`.md`) egy egyszerű, emberi szemmel is olvasható szövegformá
 ```python
 Print("Hello world!")
 ```
+
+```bash
+git clone remote_git_path
+code filenev.py
+git add filenev.py
+git commit -m "leiras"
+git push
+git status
+```
